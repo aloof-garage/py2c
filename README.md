@@ -307,8 +307,8 @@ python tests/test_compiler.py
 ## Example: Compile Hello World
 
 ```bash
-# Write hello.c
-cat > hello.c << 'EOF'
+// # Write hello.c
+// cat > hello.c << 'EOF'
 #include <stdio.h>
 int main(void) {
     printf("Hello, World!\n");
@@ -316,19 +316,19 @@ int main(void) {
 }
 EOF
 
-# Compile with py2c
-py2c hello.c -o hello
+// # Compile with py2c
+// py2c hello.c -o hello
 
-# Run
-./hello
-# → Hello, World!
+// # Run
+// ./hello
+// # → Hello, World!
 
-# Inspect assembly
-py2c -S hello.c
-cat hello.s
+// # Inspect assembly
+// py2c -S hello.c
+// cat hello.s
 
-# Inspect IR
-py2c --dump-ir hello.c
+// # Inspect IR
+// py2c --dump-ir hello.c
 ```
 
 ---
