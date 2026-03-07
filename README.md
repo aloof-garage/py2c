@@ -1,7 +1,8 @@
 # py2c — A Production-Style C Compiler Written in Python
 
 `py2c` is a complete, modular C compiler implemented in Python. It compiles C source code through all standard compiler phases — preprocessing, lexing, parsing, semantic analysis, IR generation, optimization, x86-64 code generation, object file emission, and linking — producing native Linux executables.
-
+ 
+ [I built this mostly for shits and giggles tho, just a fun project😋] 
 ---
 
 ## Architecture
