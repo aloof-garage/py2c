@@ -63,7 +63,7 @@ C Source (.c)
 ## Installation
 
 ```bash
-git clone https://github.com/aloof-garage/py2c
+git clone https://github.com/example/py2c
 cd py2c
 pip install -e .
 ```

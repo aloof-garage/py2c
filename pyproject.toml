@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "py2c"
+version = "1.0.0"
+description = "A production-style C compiler written in Python"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+py2c = "py2c.cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["py2c*"]
